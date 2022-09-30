@@ -8,7 +8,7 @@
  - dart
 -interpreted(scripting languages)
  - lua
- - [python] (programminglangauges-python)
+ - [python](programminglangauges-Python)
  - julia
  - bash 
  - zsh
